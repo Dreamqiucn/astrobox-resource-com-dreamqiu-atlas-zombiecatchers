@@ -1,0 +1,136 @@
+{
+  "item": {
+    "id": "com.dreamqiu.atlas.zombiecatchers",
+    "restype": "other",
+    "name": "僵尸榨汁机",
+    "description": "在沼泽边放下一块诱饵，退到树后。等第二只僵尸也探出头，再松开蓄满力的鱼叉。能不能一发抓住两只？\n\n把猎物带回榨汁店。先用一只柠檬仔做出十杯柠檬汁，等悬浮车把货买光，赚到的第一笔钱刚好够买喷气背包。下次出猎，长按跳跃就能飞过路障。出门前别忘了再投一批料，你在外面抓僵尸，店里也在做生意。\n\n派无人机寻找猎场，完成完美狩猎，再驾驶飞船追捕各区首领。本体包含五个区域和 38 种商品，可离线游玩。\n\n第 8 张截图为「怪奇狩猎」，第 9 张为「饮品帝国」。两项拓展均可单独选购，本体无需购买拓展即可游玩。\n\n【支持的固件版本】\n小米手环 9　3.1.17、3.1.32、3.1.35\n小米手环 9 Pro　3.1.175、3.1.187、3.1.190\n小米手环 10　3.1.26、3.1.28、3.1.33\n小米手环 10 Pro　3.101.028、3.101.036、3.101.043\n小米手环 11　4.100.139、4.100.155、4.100.177、4.100.179、4.100.188\n购买前请核对手环型号和完整固件版本。其他版本请先在 AtlasHub 中确认兼容性。\n\n【安装与授权】\n本体需付费，每份授权绑定一只手环，换手环需另购。同一只手环可用原账号恢复授权。点击安装后由 AtlasHub 插件接管。请登录并核对手环和固件兼容性，首次使用需安装手环端管理器。\n\n如需帮助，请在 AtlasHub 的「我的」中打开「反馈与工单」。",
+    "preview": [
+      "media/01-pro-1.png",
+      "media/02-pro-2.png",
+      "media/03-pro-3.png",
+      "media/04-pro-4.png",
+      "media/05-pro-5.png",
+      "media/06-pro-6.png",
+      "media/07-pro-7.png",
+      "media/08-pro-8.png",
+      "media/09-pro-9.png",
+      "media/10-narrow-1.png",
+      "media/11-narrow-2.png",
+      "media/12-narrow-3.png",
+      "media/13-narrow-4.png",
+      "media/14-narrow-5.png",
+      "media/15-narrow-6.png",
+      "media/16-narrow-7.png",
+      "media/17-narrow-8.png",
+      "media/18-narrow-9.png",
+      "media/19-disclaimer.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.webp",
+    "author": [
+      {
+        "name": "Dreamqiu",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "游戏主页",
+      "url": "https://atlashub.cn/?game=dreamqiu.zombiecatchers",
+      "icon": "globe"
+    },
+    {
+      "title": "AtlasHub用户交流群",
+      "url": "https://qm.qq.com/q/GUtwo7B8se",
+      "icon": "chats-circle"
+    }
+  ],
+  "downloads": {
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 13,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次发布，包含五区狩猎、首领追逐与榨汁店经营，支持另购怪奇狩猎和饮品帝国两项拓展。"
+        }
+      ]
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 13,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次发布，包含五区狩猎、首领追逐与榨汁店经营，支持另购怪奇狩猎和饮品帝国两项拓展。"
+        }
+      ]
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 13,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次发布，包含五区狩猎、首领追逐与榨汁店经营，支持另购怪奇狩猎和饮品帝国两项拓展。"
+        }
+      ]
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 13,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次发布，包含五区狩猎、首领追逐与榨汁店经营，支持另购怪奇狩猎和饮品帝国两项拓展。"
+        }
+      ]
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 13,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次发布，包含五区狩猎、首领追逐与榨汁店经营，支持另购怪奇狩猎和饮品帝国两项拓展。"
+        }
+      ]
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 13,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次发布，包含五区狩猎、首领追逐与榨汁店经营，支持另购怪奇狩猎和饮品帝国两项拓展。"
+        }
+      ]
+    },
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 13,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次发布，包含五区狩猎、首领追逐与榨汁店经营，支持另购怪奇狩猎和饮品帝国两项拓展。"
+        }
+      ]
+    }
+  },
+  "ext": {
+    "pluginInstall": {
+      "plugin": "AtlasHub",
+      "data": {
+        "game_id": "dreamqiu.zombiecatchers"
+      }
+    }
+  }
+}
